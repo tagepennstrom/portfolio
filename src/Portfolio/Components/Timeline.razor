@@ -1,0 +1,25 @@
+<ol class="timeline">
+    @foreach (var e in Entries)
+    {
+        <li>
+            <div class="timeline-period">@e.Period</div>
+            <div class="timeline-body">
+                <h3>@e.Title</h3>
+                <p class="muted">@e.Organization@(e.Location is null ? "" : $" · {e.Location}")</p>
+                @if (e.Details.Count > 0)
+                {
+                    <ul>
+                        @foreach (var d in e.Details)
+                        {
+                            <li>@d</li>
+                        }
+                    </ul>
+                }
+            </div>
+        </li>
+    }
+</ol>
+
+@code {
+    [Parameter, EditorRequired] public IReadOnlyList<TimelineEntry> Entries { get; set; } = [];
+}

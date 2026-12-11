@@ -1,0 +1,30 @@
+﻿@page "/"
+
+<PageTitle>Tage Pennström</PageTitle>
+
+<ProfileView Context="p">
+    <section class="hero">
+        <p class="eyebrow">@p.Title</p>
+        <h1>Hi, I'm @p.Name.</h1>
+        <p class="lead">@p.Tagline</p>
+        <div class="actions">
+            <a class="btn primary" href="cv">View my CV</a>
+            <a class="btn" href="courses">Bachelor courses</a>
+        </div>
+    </section>
+
+    <section class="cards three">
+        <a class="card link-card" href="about">
+            <h2>About me</h2>
+            <p>Who I am, what I'm interested in and how to reach me.</p>
+        </a>
+        <a class="card link-card" href="cv">
+            <h2>CV</h2>
+            <p>Education, experience, skills and languages.</p>
+        </a>
+        <a class="card link-card" href="courses">
+            <h2>Courses</h2>
+            <p>@p.Degree.Courses.Count courses from my @p.Degree.Name.</p>
+        </a>
+    </section>
+</ProfileView>

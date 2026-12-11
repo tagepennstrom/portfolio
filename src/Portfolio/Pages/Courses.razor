@@ -1,0 +1,69 @@
+@page "/courses"
+
+<PageTitle>Courses · Tage Pennström</PageTitle>
+
+<ProfileView Context="p">
+    @{
+        var degree = p.Degree;
+        var categories = degree.Courses.Select(c => c.Category).Distinct().Order().ToList();
+        var filtered = degree.Courses
+            .Where(c => _category is null || c.Category == _category)
+            .Where(c => string.IsNullOrWhiteSpace(_query)
+                        || c.Name.Contains(_query, StringComparison.OrdinalIgnoreCase)
+                        || c.Code.Contains(_query, StringComparison.OrdinalIgnoreCase)
+                        || c.Description.Contains(_query, StringComparison.OrdinalIgnoreCase))
+            .ToList();
+        var completed = degree.Courses.Sum(c => c.Credits);
+    }
+
+    <h1>Bachelor courses</h1>
+    <p class="muted">@degree.Name · @degree.University · @degree.Period</p>
+
+    <div class="stats">
+        <div class="stat"><span class="stat-value">@degree.Courses.Count</span><span class="stat-label">courses</span></div>
+        <div class="stat"><span class="stat-value">@completed.ToString("0.#")</span><span class="stat-label">of @degree.TotalCredits credits</span></div>
+    </div>
+
+    <div class="filters">
+        <input type="search" placeholder="Search courses…" aria-label="Search courses"
+               @bind="_query" @bind:event="oninput" />
+        <div class="chips" role="group" aria-label="Filter by category">
+            <button class="chip @(_category is null ? "active" : "")" @onclick="() => _category = null">All</button>
+            @foreach (var cat in categories)
+            {
+                <button class="chip @(_category == cat ? "active" : "")" @onclick="() => _category = cat">@cat</button>
+            }
+        </div>
+    </div>
+
+    @if (filtered.Count == 0)
+    {
+        <p class="state">No courses match.</p>
+    }
+
+    @foreach (var year in filtered.GroupBy(c => c.Year).OrderBy(g => g.Key))
+    {
+        <section>
+            <h2>Year @year.Key <span class="muted small">· @year.Sum(c => c.Credits).ToString("0.#") credits</span></h2>
+            <div class="cards two">
+                @foreach (var c in year)
+                {
+                    <article class="card course">
+                        <div class="course-meta">
+                            <span class="code">@c.Code</span>
+                            <span>@c.Credits.ToString("0.#") cr · @c.Term</span>
+                        </div>
+                        <h3>@c.Name</h3>
+                        <p>@c.Description</p>
+                        <span class="badge">@c.Category</span>
+                    </article>
+                }
+            </div>
+        </section>
+    }
+</ProfileView>
+
+@code {
+    private string? _query;
+    private string? _category;
+}

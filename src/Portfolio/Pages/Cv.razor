@@ -1,0 +1,51 @@
+@page "/cv"
+
+<PageTitle>CV · Tage Pennström</PageTitle>
+
+<ProfileView Context="p">
+    <div class="page-head">
+        <h1>CV</h1>
+        @if (!string.IsNullOrWhiteSpace(p.CvPdf))
+        {
+            <a class="btn primary" href="@p.CvPdf" download>Download PDF</a>
+        }
+    </div>
+
+    <section>
+        <h2>Education</h2>
+        <Timeline Entries="p.Education" />
+    </section>
+
+    <section>
+        <h2>Experience</h2>
+        <Timeline Entries="p.Experience" />
+    </section>
+
+    <section>
+        <h2>Skills</h2>
+        <div class="cards three">
+            @foreach (var group in p.Skills)
+            {
+                <div class="card">
+                    <h3>@group.Category</h3>
+                    <ul class="tags">
+                        @foreach (var item in group.Items)
+                        {
+                            <li>@item</li>
+                        }
+                    </ul>
+                </div>
+            }
+        </div>
+    </section>
+
+    <section>
+        <h2>Languages</h2>
+        <ul class="plain">
+            @foreach (var lang in p.Languages)
+            {
+                <li><strong>@lang.Name</strong> <span class="muted">· @lang.Level</span></li>
+            }
+        </ul>
+    </section>
+</ProfileView>

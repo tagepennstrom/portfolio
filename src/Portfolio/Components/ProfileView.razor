@@ -1,0 +1,28 @@
+@* Loads the profile and renders ChildContent once it is available. *@
+@inject ProfileService Profiles
+
+@if (_error is not null)
+{
+    <p class="state error" role="alert">Could not load content: @_error</p>
+}
+else if (_profile is null)
+{
+    <p class="state">Loading…</p>
+}
+else
+{
+    @ChildContent(_profile)
+}
+
+@code {
+    [Parameter, EditorRequired] public RenderFragment<Profile> ChildContent { get; set; } = default!;
+
+    private Profile? _profile;
+    private string? _error;
+
+    protected override async Task OnInitializedAsync()
+    {
+        try { _profile = await Profiles.GetAsync(); }
+        catch (Exception ex) { _error = ex.Message; }
+    }
+}

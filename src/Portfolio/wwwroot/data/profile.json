@@ -1,0 +1,71 @@
+{
+  "name": "Tage Pennström",
+  "title": "Computer Science Student",
+  "tagline": "[PLACEHOLDER] One sentence about what you build and what drives you.",
+  "location": "[PLACEHOLDER] City, Sweden",
+  "bio": [
+    "[PLACEHOLDER] A short paragraph introducing yourself: who you are, what you study and what you enjoy working on.",
+    "[PLACEHOLDER] A second paragraph about your goals, the kind of role you are looking for, or a project you are proud of."
+  ],
+  "interests": [
+    "[PLACEHOLDER] Interest 1",
+    "[PLACEHOLDER] Interest 2",
+    "[PLACEHOLDER] Interest 3"
+  ],
+  "contact": [
+    { "label": "GitHub", "url": "https://github.com/tagepennstrom" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/" },
+    { "label": "Email", "url": "mailto:you@example.com" }
+  ],
+  "cvPdf": null,
+  "education": [
+    {
+      "title": "BSc in Computer Science",
+      "organization": "[PLACEHOLDER] University",
+      "period": "20XX – 20XX",
+      "location": "[PLACEHOLDER] City",
+      "details": [
+        "[PLACEHOLDER] Focus areas, thesis topic or notable achievements."
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "title": "[PLACEHOLDER] Role",
+      "organization": "[PLACEHOLDER] Company",
+      "period": "20XX – present",
+      "location": "[PLACEHOLDER] City",
+      "details": [
+        "[PLACEHOLDER] What you did and what you achieved.",
+        "[PLACEHOLDER] Technologies or responsibilities."
+      ]
+    }
+  ],
+  "skills": [
+    { "category": "Languages", "items": ["C#", "Java", "Python", "C", "SQL"] },
+    { "category": "Frameworks & tools", "items": [".NET", "Blazor", "Git", "Linux"] },
+    { "category": "Concepts", "items": ["Algorithms & data structures", "Databases", "Software engineering"] }
+  ],
+  "languages": [
+    { "name": "Swedish", "level": "Native" },
+    { "name": "English", "level": "Fluent" }
+  ],
+  "degree": {
+    "name": "Bachelor of Science in Computer Science",
+    "university": "[PLACEHOLDER] University",
+    "period": "20XX – 20XX",
+    "totalCredits": 180,
+    "courses": [
+      { "code": "XX0001", "name": "[PLACEHOLDER] Introduction to Programming", "credits": 7.5, "year": 1, "term": "Autumn", "category": "Programming", "description": "[PLACEHOLDER] What the course covered." },
+      { "code": "XX0002", "name": "[PLACEHOLDER] Discrete Mathematics", "credits": 7.5, "year": 1, "term": "Autumn", "category": "Mathematics", "description": "[PLACEHOLDER] What the course covered." },
+      { "code": "XX0003", "name": "[PLACEHOLDER] Linear Algebra", "credits": 7.5, "year": 1, "term": "Spring", "category": "Mathematics", "description": "[PLACEHOLDER] What the course covered." },
+      { "code": "XX0004", "name": "[PLACEHOLDER] Object-Oriented Programming", "credits": 7.5, "year": 1, "term": "Spring", "category": "Programming", "description": "[PLACEHOLDER] What the course covered." },
+      { "code": "XX0005", "name": "[PLACEHOLDER] Algorithms and Data Structures", "credits": 7.5, "year": 2, "term": "Autumn", "category": "Theory", "description": "[PLACEHOLDER] What the course covered." },
+      { "code": "XX0006", "name": "[PLACEHOLDER] Databases", "credits": 7.5, "year": 2, "term": "Autumn", "category": "Systems", "description": "[PLACEHOLDER] What the course covered." },
+      { "code": "XX0007", "name": "[PLACEHOLDER] Computer Architecture", "credits": 7.5, "year": 2, "term": "Spring", "category": "Systems", "description": "[PLACEHOLDER] What the course covered." },
+      { "code": "XX0008", "name": "[PLACEHOLDER] Operating Systems", "credits": 7.5, "year": 2, "term": "Spring", "category": "Systems", "description": "[PLACEHOLDER] What the course covered." },
+      { "code": "XX0009", "name": "[PLACEHOLDER] Software Engineering Project", "credits": 15, "year": 3, "term": "Autumn", "category": "Software Engineering", "description": "[PLACEHOLDER] What the course covered." },
+      { "code": "XX0010", "name": "[PLACEHOLDER] Bachelor's Thesis", "credits": 15, "year": 3, "term": "Spring", "category": "Thesis", "description": "[PLACEHOLDER] Thesis title and topic." }
+    ]
+  }
+}

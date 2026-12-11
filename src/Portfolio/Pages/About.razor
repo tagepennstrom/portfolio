@@ -1,0 +1,35 @@
+@page "/about"
+
+<PageTitle>About · Tage Pennström</PageTitle>
+
+<ProfileView Context="p">
+    <h1>About me</h1>
+    <p class="muted">@p.Location</p>
+
+    <section class="prose">
+        @foreach (var paragraph in p.Bio)
+        {
+            <p>@paragraph</p>
+        }
+    </section>
+
+    <section>
+        <h2>Interests</h2>
+        <ul class="tags">
+            @foreach (var interest in p.Interests)
+            {
+                <li>@interest</li>
+            }
+        </ul>
+    </section>
+
+    <section>
+        <h2>Contact</h2>
+        <ul class="contact">
+            @foreach (var c in p.Contact)
+            {
+                <li><a href="@c.Url" target="_blank" rel="noopener">@c.Label</a></li>
+            }
+        </ul>
+    </section>
+</ProfileView>

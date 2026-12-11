@@ -1,0 +1,17 @@
+@* Links are relative (no leading slash) so they work under the /portfolio/ base path on GitHub Pages. *@
+<header class="site-header">
+    <nav class="container nav">
+        <NavLink class="brand" href="" Match="NavLinkMatch.All">Tage Pennström</NavLink>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="@_open" @onclick="() => _open = !_open">☰</button>
+        <ul class="nav-links @(_open ? "open" : "")" @onclick="() => _open = false">
+            <li><NavLink href="" Match="NavLinkMatch.All">Home</NavLink></li>
+            <li><NavLink href="about">About</NavLink></li>
+            <li><NavLink href="cv">CV</NavLink></li>
+            <li><NavLink href="courses">Courses</NavLink></li>
+        </ul>
+    </nav>
+</header>
+
+@code {
+    private bool _open;
+}

@@ -1,0 +1,14 @@
+﻿@inherits LayoutComponentBase
+
+<div class="page">
+    <NavMenu />
+    <main class="container">
+        @Body
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <span>© @DateTime.Now.Year Tage Pennström</span>
+            <span>Built with C# and Blazor WebAssembly</span>
+        </div>
+    </footer>
+</div>
