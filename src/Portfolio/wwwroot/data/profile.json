@@ -223,7 +223,13 @@
         "term": "Spring",
         "category": "Systems",
         "description": "How operating systems work, along with concurrent and process-oriented programming.",
-        "url": "https://www.uu.se/en/study/course?query=1DT096"
+        "url": "https://www.uu.se/en/study/course?query=1DT096",
+        "tech": [
+          "C",
+          "Erlang",
+          "Go",
+          "Svelte"
+        ]
       },
       {
         "code": "1MS321",
