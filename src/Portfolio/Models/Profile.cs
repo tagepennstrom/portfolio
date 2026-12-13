@@ -42,4 +42,5 @@ public record Course(
     int Year,
     string Term,
     string Category,
-    string Description);
+    string Description,
+    string? Url = null);

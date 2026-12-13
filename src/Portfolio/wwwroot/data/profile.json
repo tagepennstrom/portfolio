@@ -13,17 +13,26 @@
     "[PLACEHOLDER] Interest 3"
   ],
   "contact": [
-    { "label": "GitHub", "url": "https://github.com/tagepennstrom" },
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/" },
-    { "label": "Email", "url": "mailto:you@example.com" }
+    {
+      "label": "GitHub",
+      "url": "https://github.com/tagepennstrom"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:you@example.com"
+    }
   ],
   "cvPdf": null,
   "education": [
     {
       "title": "BSc in Computer Science",
-      "organization": "[PLACEHOLDER] University",
+      "organization": "Uppsala University",
       "period": "20XX – 20XX",
-      "location": "[PLACEHOLDER] City",
+      "location": "Uppsala",
       "details": [
         "[PLACEHOLDER] Focus areas, thesis topic or notable achievements."
       ]
@@ -42,30 +51,270 @@
     }
   ],
   "skills": [
-    { "category": "Languages", "items": ["C#", "Java", "Python", "C", "SQL"] },
-    { "category": "Frameworks & tools", "items": [".NET", "Blazor", "Git", "Linux"] },
-    { "category": "Concepts", "items": ["Algorithms & data structures", "Databases", "Software engineering"] }
+    {
+      "category": "Languages",
+      "items": [
+        "C#",
+        "Java",
+        "Python",
+        "C",
+        "SQL"
+      ]
+    },
+    {
+      "category": "Frameworks & tools",
+      "items": [
+        ".NET",
+        "Blazor",
+        "Git",
+        "Linux"
+      ]
+    },
+    {
+      "category": "Concepts",
+      "items": [
+        "Algorithms & data structures",
+        "Databases",
+        "Software engineering"
+      ]
+    }
   ],
   "languages": [
-    { "name": "Swedish", "level": "Native" },
-    { "name": "English", "level": "Fluent" }
+    {
+      "name": "Swedish",
+      "level": "Native"
+    },
+    {
+      "name": "English",
+      "level": "Fluent"
+    }
   ],
   "degree": {
     "name": "Bachelor of Science in Computer Science",
-    "university": "[PLACEHOLDER] University",
+    "university": "Uppsala University",
     "period": "20XX – 20XX",
     "totalCredits": 180,
     "courses": [
-      { "code": "XX0001", "name": "[PLACEHOLDER] Introduction to Programming", "credits": 7.5, "year": 1, "term": "Autumn", "category": "Programming", "description": "[PLACEHOLDER] What the course covered." },
-      { "code": "XX0002", "name": "[PLACEHOLDER] Discrete Mathematics", "credits": 7.5, "year": 1, "term": "Autumn", "category": "Mathematics", "description": "[PLACEHOLDER] What the course covered." },
-      { "code": "XX0003", "name": "[PLACEHOLDER] Linear Algebra", "credits": 7.5, "year": 1, "term": "Spring", "category": "Mathematics", "description": "[PLACEHOLDER] What the course covered." },
-      { "code": "XX0004", "name": "[PLACEHOLDER] Object-Oriented Programming", "credits": 7.5, "year": 1, "term": "Spring", "category": "Programming", "description": "[PLACEHOLDER] What the course covered." },
-      { "code": "XX0005", "name": "[PLACEHOLDER] Algorithms and Data Structures", "credits": 7.5, "year": 2, "term": "Autumn", "category": "Theory", "description": "[PLACEHOLDER] What the course covered." },
-      { "code": "XX0006", "name": "[PLACEHOLDER] Databases", "credits": 7.5, "year": 2, "term": "Autumn", "category": "Systems", "description": "[PLACEHOLDER] What the course covered." },
-      { "code": "XX0007", "name": "[PLACEHOLDER] Computer Architecture", "credits": 7.5, "year": 2, "term": "Spring", "category": "Systems", "description": "[PLACEHOLDER] What the course covered." },
-      { "code": "XX0008", "name": "[PLACEHOLDER] Operating Systems", "credits": 7.5, "year": 2, "term": "Spring", "category": "Systems", "description": "[PLACEHOLDER] What the course covered." },
-      { "code": "XX0009", "name": "[PLACEHOLDER] Software Engineering Project", "credits": 15, "year": 3, "term": "Autumn", "category": "Software Engineering", "description": "[PLACEHOLDER] What the course covered." },
-      { "code": "XX0010", "name": "[PLACEHOLDER] Bachelor's Thesis", "credits": 15, "year": 3, "term": "Spring", "category": "Thesis", "description": "[PLACEHOLDER] Thesis title and topic." }
+      {
+        "code": "1DT051",
+        "name": "Information Technology",
+        "credits": 10,
+        "year": 1,
+        "term": "Autumn",
+        "category": "Systems",
+        "description": "An introduction to the IT field and the Computer Science programme, covering the basics of how computers and information systems work.",
+        "url": "https://www.uu.se/en/study/course?query=1DT051"
+      },
+      {
+        "code": "1MA010",
+        "name": "Basic Course in Mathematics",
+        "credits": 5,
+        "year": 1,
+        "term": "Autumn",
+        "category": "Mathematics",
+        "description": "Mathematical language, logic and set theory, polynomials, complex numbers, elementary functions and conic sections.",
+        "url": "https://www.uu.se/en/study/course?query=1MA010"
+      },
+      {
+        "code": "1MA004",
+        "name": "Algebra I",
+        "credits": 5,
+        "year": 1,
+        "term": "Autumn",
+        "category": "Mathematics",
+        "description": "Logic and set theory, functions and relations, induction, divisibility and congruences, Diophantine equations and polynomial factorisation.",
+        "url": "https://www.uu.se/en/study/course?query=1MA004"
+      },
+      {
+        "code": "1DL201",
+        "name": "Program Design and Data Structures",
+        "credits": 20,
+        "year": 1,
+        "term": "Autumn–Spring",
+        "category": "Programming",
+        "description": "Program design and fundamental data structures, taught through functional programming.",
+        "url": "https://www.uu.se/en/study/course?query=1DL201"
+      },
+      {
+        "code": "1MA025",
+        "name": "Linear Algebra and Geometry I",
+        "credits": 5,
+        "year": 1,
+        "term": "Spring",
+        "category": "Mathematics",
+        "description": "Linear systems and Gaussian elimination, matrices and determinants, vectors, lines and planes, and rotations and projections in R² and R³.",
+        "url": "https://www.uu.se/en/study/course?query=1MA025"
+      },
+      {
+        "code": "1DT093",
+        "name": "Computer Architecture",
+        "credits": 10,
+        "year": 1,
+        "term": "Spring",
+        "category": "Systems",
+        "description": "How modern computers are built: pipelines, memory, instruction sets, I/O, interrupts and synchronisation, with programming in assembly language.",
+        "url": "https://www.uu.se/en/study/course?query=1DT093"
+      },
+      {
+        "code": "1MA027",
+        "name": "Logic and Proof Techniques I",
+        "credits": 5,
+        "year": 1,
+        "term": "Spring",
+        "category": "Theory",
+        "description": "The basics of propositional and predicate logic and of writing mathematical proofs.",
+        "url": "https://www.uu.se/en/study/course?query=1MA027"
+      },
+      {
+        "code": "1MA009",
+        "name": "Automata Theory",
+        "credits": 5,
+        "year": 1,
+        "term": "Spring",
+        "category": "Theory",
+        "description": "Computability and models of computation: finite automata, grammars and Turing machines.",
+        "url": "https://www.uu.se/en/study/course?query=1MA009"
+      },
+      {
+        "code": "1DL221",
+        "name": "Imperative and Object-Oriented Programming Methodology",
+        "credits": 20,
+        "year": 2,
+        "term": "Autumn",
+        "category": "Programming",
+        "description": "Imperative and object-oriented programming and program methodology, with a large practical programming component.",
+        "url": "https://www.uu.se/en/study/course?query=1DL221"
+      },
+      {
+        "code": "1MA013",
+        "name": "Single Variable Calculus",
+        "credits": 10,
+        "year": 2,
+        "term": "Autumn",
+        "category": "Mathematics",
+        "description": "Limits, continuity, derivatives, integrals, series, Taylor expansions and basic ordinary differential equations.",
+        "url": "https://www.uu.se/en/study/course?query=1MA013"
+      },
+      {
+        "code": "1MD034",
+        "name": "System Design with a User Perspective",
+        "credits": 5,
+        "year": 2,
+        "term": "Spring",
+        "category": "Software Engineering",
+        "description": "Designing software systems with the user in focus, combining system design with usability and user-centred methods.",
+        "url": "https://www.uu.se/en/study/course?query=1MD034"
+      },
+      {
+        "code": "1DT096",
+        "name": "Operating Systems and Process-Oriented Programming",
+        "credits": 15,
+        "year": 2,
+        "term": "Spring",
+        "category": "Systems",
+        "description": "How operating systems work, along with concurrent and process-oriented programming.",
+        "url": "https://www.uu.se/en/study/course?query=1DT096"
+      },
+      {
+        "code": "1MS321",
+        "name": "Probability and Statistics DV",
+        "credits": 5,
+        "year": 2,
+        "term": "Spring",
+        "category": "Mathematics",
+        "description": "Probability theory and statistical methods for computer science students.",
+        "url": "https://www.uu.se/en/study/course?query=1MS321"
+      },
+      {
+        "code": "1DT052",
+        "name": "Computer Networks I",
+        "credits": 5,
+        "year": 3,
+        "term": "Autumn",
+        "category": "Systems",
+        "description": "Data transfer between computers, the Internet protocol suite, analysis and specification of protocols, and network performance.",
+        "url": "https://www.uu.se/en/study/course?query=1DT052"
+      },
+      {
+        "code": "1DL251",
+        "name": "Software Engineering and Project Management",
+        "credits": 5,
+        "year": 3,
+        "term": "Autumn",
+        "category": "Software Engineering",
+        "description": "Software development processes, requirements, design, testing, maintenance and project management, including process models for safety-critical systems.",
+        "url": "https://www.uu.se/en/study/course?query=1DL251"
+      },
+      {
+        "code": "1DL305",
+        "name": "Database Design I CS",
+        "credits": 5,
+        "year": 3,
+        "term": "Autumn",
+        "category": "Data & AI",
+        "description": "Database design principles, the ER model, relational databases and SQL.",
+        "url": "https://www.uu.se/en/study/course?query=1DL305"
+      },
+      {
+        "code": "1DT072",
+        "name": "Secure Computer Systems I",
+        "credits": 5,
+        "year": 3,
+        "term": "Autumn",
+        "category": "Systems",
+        "description": "Technical data security: identification, authenticity, access control and information flow control.",
+        "url": "https://www.uu.se/en/study/course?query=1DT072"
+      },
+      {
+        "code": "1DL231",
+        "name": "Algorithms and Data Structures II",
+        "credits": 5,
+        "year": 3,
+        "term": "Autumn",
+        "category": "Theory",
+        "description": "Recurrences, dynamic programming, greedy algorithms, graph algorithms such as minimum spanning trees and shortest paths, and string matching.",
+        "url": "https://www.uu.se/en/study/course?query=1DL231"
+      },
+      {
+        "code": "1MA024",
+        "name": "Linear Algebra II",
+        "credits": 5,
+        "year": 3,
+        "term": "Autumn",
+        "category": "Mathematics",
+        "description": "Vector spaces, linear maps, orthogonality, quadratic forms, eigenvalues and the spectral theorem, and systems of linear ODEs.",
+        "url": "https://www.uu.se/en/study/course?query=1MA024"
+      },
+      {
+        "code": "1TD169",
+        "name": "Data Engineering I",
+        "credits": 5,
+        "year": 3,
+        "term": "Spring",
+        "category": "Data & AI",
+        "description": "Analysing datasets too large for traditional databases: scalable system design, batch analysis and cloud computing, with hands-on frameworks.",
+        "url": "https://www.uu.se/en/study/course?query=1TD169"
+      },
+      {
+        "code": "1DL034",
+        "name": "Introduction to Machine Learning",
+        "credits": 5,
+        "year": 3,
+        "term": "Spring",
+        "category": "Data & AI",
+        "description": "A practical introduction to supervised and unsupervised learning: regression, classification trees, neural networks, clustering, dimensionality reduction and cross-validation.",
+        "url": "https://www.uu.se/en/study/course?query=1DL034"
+      },
+      {
+        "code": "1DT340",
+        "name": "Degree Project C in Computer Science",
+        "credits": 15,
+        "year": 3,
+        "term": "Spring",
+        "category": "Thesis",
+        "description": "An independent bachelor's project applying computer science to a specific research or development problem.",
+        "url": "https://www.uu.se/en/study/course?query=1DT340"
+      }
     ]
   }
 }

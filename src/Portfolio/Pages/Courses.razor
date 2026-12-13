@@ -53,7 +53,16 @@
                             <span class="code">@c.Code</span>
                             <span>@c.Credits.ToString("0.#") cr · @c.Term</span>
                         </div>
-                        <h3>@c.Name</h3>
+                        <h3>
+                            @if (string.IsNullOrEmpty(c.Url))
+                            {
+                                @c.Name
+                            }
+                            else
+                            {
+                                <a href="@c.Url" target="_blank" rel="noopener">@c.Name</a>
+                            }
+                        </h3>
                         <p>@c.Description</p>
                         <span class="badge">@c.Category</span>
                     </article>
