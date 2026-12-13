@@ -119,6 +119,7 @@ main.container { flex: 1; padding-block: 3rem 4rem; }
     background: var(--accent-soft); color: var(--accent);
 }
 .badge { display: inline-block; margin-top: 0.75rem; }
+.badge.status { background: transparent; border: 1px dashed var(--muted); color: var(--muted); margin-left: 0.3rem; }
 .plain, .contact { list-style: none; padding: 0; }
 .contact { display: flex; flex-wrap: wrap; gap: 1rem; }
 

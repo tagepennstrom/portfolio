@@ -44,4 +44,5 @@ public record Course(
     string Category,
     string Description,
     string? Url = null,
-    IReadOnlyList<string>? Tech = null);
+    IReadOnlyList<string>? Tech = null,
+    string? Status = null);

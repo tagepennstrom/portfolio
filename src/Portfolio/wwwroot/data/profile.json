@@ -8,9 +8,9 @@
     "Alongside my studies I teach mathematics and programming to lower secondary school students, and I have work experience from the service and logistics sectors. I'm now looking for opportunities to put my IT skills to work in a professional setting."
   ],
   "interests": [
-    "[PLACEHOLDER] Interest 1",
-    "[PLACEHOLDER] Interest 2",
-    "[PLACEHOLDER] Interest 3"
+    "Music",
+    "New technology",
+    "The sea"
   ],
   "contact": [
     {
@@ -26,7 +26,7 @@
       "url": "mailto:you@example.com"
     }
   ],
-  "cvPdf": null,
+  "cvPdf": "cv.pdf",
   "education": [
     {
       "title": "BSc in Computer Science",
@@ -359,7 +359,8 @@
         "term": "Spring",
         "category": "Thesis",
         "description": "An independent bachelor's project applying computer science to a specific research or development problem.",
-        "url": "https://www.uu.se/en/study/course?query=1DT340"
+        "url": "https://www.uu.se/en/study/course?query=1DT340",
+        "status": "Awaiting grade"
       },
       {
         "code": "5MU047",

@@ -83,6 +83,10 @@
                             </ul>
                         }
                         <span class="badge">@c.Category</span>
+                        @if (!string.IsNullOrEmpty(c.Status))
+                        {
+                            <span class="badge status">@c.Status</span>
+                        }
                     </article>
                 }
             </div>
