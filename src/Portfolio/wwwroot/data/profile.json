@@ -2,10 +2,10 @@
   "name": "Tage Pennström",
   "title": "Computer Science Student",
   "tagline": "I love technology, and I enjoy finding problems, solving them and making systems easier and more pleasant to use.",
-  "location": "[PLACEHOLDER] City, Sweden",
+  "location": "Uppsala, Sweden",
   "bio": [
     "I'm a Computer Science student at Uppsala University (2023–2026). I love technology, and what drives me most is tracking down problems, solving them and improving how people experience the systems they use.",
-    "[PLACEHOLDER] A second paragraph about your goals, the kind of role you are looking for, or a project you are proud of."
+    "Alongside my studies I teach mathematics and programming to lower secondary school students, and I have work experience from the service and logistics sectors. I'm now looking for opportunities to put my IT skills to work in a professional setting."
   ],
   "interests": [
     "[PLACEHOLDER] Interest 1",
@@ -34,48 +34,78 @@
       "period": "2023 – 2026",
       "location": "Uppsala",
       "details": [
-        "[PLACEHOLDER] Focus areas, thesis topic or notable achievements."
+        "Algorithms, data structures and software development. See the Courses page for the full list."
       ]
+    },
+    {
+      "title": "Technology Programme (upper secondary)",
+      "organization": "NTI-Gymnasiet",
+      "period": "2019 – 2022",
+      "location": "Uppsala",
+      "details": []
     }
   ],
   "experience": [
     {
-      "title": "[PLACEHOLDER] Role",
-      "organization": "[PLACEHOLDER] Company",
-      "period": "20XX – present",
-      "location": "[PLACEHOLDER] City",
+      "title": "Mathematics and Programming Teacher",
+      "organization": "Ansgarskolorna",
+      "period": "Present",
+      "location": "Uppsala",
       "details": [
-        "[PLACEHOLDER] What you did and what you achieved.",
-        "[PLACEHOLDER] Technologies or responsibilities."
+        "Teaching and tutoring lower secondary school students in technical subjects."
       ]
+    },
+    {
+      "title": "Production Worker, Catering",
+      "organization": "Gate Gourmet",
+      "period": "Summer 2024",
+      "location": "Arlanda",
+      "details": []
+    },
+    {
+      "title": "Driver, Car Sales",
+      "organization": "Kamux",
+      "period": "Summer 2023",
+      "location": "Uppsala",
+      "details": []
+    },
+    {
+      "title": "Store Associate and Cashier",
+      "organization": "City Gross Gränbystaden",
+      "period": "Summer 2022",
+      "location": "Uppsala",
+      "details": []
     }
   ],
   "skills": [
     {
       "category": "Languages",
       "items": [
-        "C#",
-        "Java",
         "Python",
+        "JavaScript",
+        "TypeScript",
         "C",
+        "Erlang",
+        "Go",
         "SQL"
       ]
     },
     {
       "category": "Frameworks & tools",
       "items": [
+        "Svelte",
         ".NET",
         "Blazor",
-        "Git",
-        "Linux"
+        "Git"
       ]
     },
     {
-      "category": "Concepts",
+      "category": "Other",
       "items": [
         "Algorithms & data structures",
-        "Databases",
-        "Software engineering"
+        "Software development",
+        "Teaching mathematics and programming",
+        "Driving licence (B)"
       ]
     }
   ],
@@ -86,7 +116,7 @@
     },
     {
       "name": "English",
-      "level": "Fluent"
+      "level": "Very good"
     }
   ],
   "degree": {
