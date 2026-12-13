@@ -64,6 +64,24 @@
                             }
                         </h3>
                         <p>@c.Description</p>
+                        @if (c.Tech is { Count: > 0 })
+                        {
+                            <ul class="tech" aria-label="Languages and tools">
+                                @foreach (var t in c.Tech)
+                                {
+                                    <li title="@t">
+                                        @if (TechIcons.TryGetValue(t, out var icon))
+                                        {
+                                            <img src="img/tech/@icon" alt="@t" width="28" height="28" loading="lazy" />
+                                        }
+                                        else
+                                        {
+                                            <span class="tech-text">@t</span>
+                                        }
+                                    </li>
+                                }
+                            </ul>
+                        }
                         <span class="badge">@c.Category</span>
                     </article>
                 }
@@ -75,4 +93,12 @@
 @code {
     private string? _query;
     private string? _category;
+
+    // Logo files in wwwroot/img/tech. Tech without a logo is shown as a text badge.
+    private static readonly Dictionary<string, string> TechIcons = new(StringComparer.OrdinalIgnoreCase)
+    {
+        ["Python"] = "python.svg",
+        ["JavaScript"] = "javascript.svg",
+        ["TypeScript"] = "typescript.svg",
+    };
 }

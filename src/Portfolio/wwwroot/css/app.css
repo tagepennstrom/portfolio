@@ -155,6 +155,12 @@ main.container { flex: 1; padding-block: 3rem 4rem; }
 .chip.active { background: var(--accent); border-color: var(--accent); color: #fff; }
 
 .course-meta { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--muted); margin-bottom: 0.35rem; }
+.tech { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; padding: 0; margin: 0 0 0.75rem; }
+.tech img { display: block; width: 28px; height: 28px; border-radius: 4px; }
+.tech-text {
+    display: inline-block; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.03em; padding: 0.3rem 0.5rem;
+    border: 1px solid var(--border); border-radius: 4px; color: var(--text);
+}
 .course .code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
 
 /* ===== Blazor framework UI ===== */

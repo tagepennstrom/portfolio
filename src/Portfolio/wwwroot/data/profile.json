@@ -1,10 +1,10 @@
 {
   "name": "Tage Pennström",
   "title": "Computer Science Student",
-  "tagline": "[PLACEHOLDER] One sentence about what you build and what drives you.",
+  "tagline": "I love technology, and I enjoy finding problems, solving them and making systems easier and more pleasant to use.",
   "location": "[PLACEHOLDER] City, Sweden",
   "bio": [
-    "[PLACEHOLDER] A short paragraph introducing yourself: who you are, what you study and what you enjoy working on.",
+    "I'm a Computer Science student at Uppsala University (2023–2026). I love technology, and what drives me most is tracking down problems, solving them and improving how people experience the systems they use.",
     "[PLACEHOLDER] A second paragraph about your goals, the kind of role you are looking for, or a project you are proud of."
   ],
   "interests": [
@@ -31,7 +31,7 @@
     {
       "title": "BSc in Computer Science",
       "organization": "Uppsala University",
-      "period": "20XX – 20XX",
+      "period": "2023 – 2026",
       "location": "Uppsala",
       "details": [
         "[PLACEHOLDER] Focus areas, thesis topic or notable achievements."
@@ -92,7 +92,7 @@
   "degree": {
     "name": "Bachelor of Science in Computer Science",
     "university": "Uppsala University",
-    "period": "20XX – 20XX",
+    "period": "2023 – 2026",
     "totalCredits": 180,
     "courses": [
       {
@@ -103,7 +103,10 @@
         "term": "Autumn",
         "category": "Systems",
         "description": "An introduction to the IT field and the Computer Science programme, covering the basics of how computers and information systems work.",
-        "url": "https://www.uu.se/en/study/course?query=1DT051"
+        "url": "https://www.uu.se/en/study/course?query=1DT051",
+        "tech": [
+          "Python"
+        ]
       },
       {
         "code": "1MA010",
@@ -132,8 +135,12 @@
         "year": 1,
         "term": "Autumn–Spring",
         "category": "Programming",
-        "description": "Program design and fundamental data structures, taught through functional programming.",
-        "url": "https://www.uu.se/en/study/course?query=1DL201"
+        "description": "Program design and fundamental data structures, such as lists, trees and hash tables, with a focus on writing correct, well-structured programs.",
+        "url": "https://www.uu.se/en/study/course?query=1DL201",
+        "tech": [
+          "JavaScript",
+          "TypeScript"
+        ]
       },
       {
         "code": "1MA025",
@@ -153,7 +160,10 @@
         "term": "Spring",
         "category": "Systems",
         "description": "How modern computers are built: pipelines, memory, instruction sets, I/O, interrupts and synchronisation, with programming in assembly language.",
-        "url": "https://www.uu.se/en/study/course?query=1DT093"
+        "url": "https://www.uu.se/en/study/course?query=1DT093",
+        "tech": [
+          "MIPS"
+        ]
       },
       {
         "code": "1MA027",
@@ -314,6 +324,16 @@
         "category": "Thesis",
         "description": "An independent bachelor's project applying computer science to a specific research or development problem.",
         "url": "https://www.uu.se/en/study/course?query=1DT340"
+      },
+      {
+        "code": "5MU047",
+        "name": "Elementary Music Theory",
+        "credits": 7.5,
+        "year": 3,
+        "term": "Elective",
+        "category": "Elective",
+        "description": "The fundamentals of music theory, taken as a distance course: notation, scales, intervals, chords and harmony.",
+        "url": "https://www.uu.se/en/study/course?query=5MU047"
       }
     ]
   }
